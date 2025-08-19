@@ -11,7 +11,7 @@ class AppTheme {
         onSurface: AppColorsDark.onPrimary,
       ),
       appBarTheme: AppBarTheme(
-        backgroundColor: AppColorsDark.primaryColor,
+        backgroundColor: AppColorsDark.background.withAlpha(100),
         foregroundColor: AppColorsDark.onPrimary,
         titleTextStyle: TextStyle(
           color: AppColorsDark.onPrimary,
